@@ -1,0 +1,21 @@
+10 CONSULTAS CON INNER JOIN PARA PROBAR EL AGENTE IA
+
+1. "Muéstrame todas las ventas con el nombre completo del cliente y empleado que las realizó"
+
+2. "¿Cuáles son los productos que se han vendido y en qué cantidad? Incluye el nombre del producto"
+
+3. "Lista todos los trámites realizados con el nombre del cliente y empleado que los atendió"
+
+4. "Muéstrame las ventas del cliente Josué Saul con el nombre del empleado que las realizó"
+
+5. "¿Qué productos se vendieron en la venta número 1? Incluye nombre del producto y cantidad"
+
+6. "Lista todos los pagos realizados con el nombre del cliente y empleado de la venta correspondiente"
+
+7. "Muéstrame las ventas realizadas por el empleado Lesther Quim con el nombre del cliente"
+
+8. "¿Cuáles son los trámites de tipo SAT realizados? Incluye nombre del cliente y empleado"
+
+9. "Lista todas las ventas con el total y los nombres completos del cliente y empleado"
+
+10. "Muéstrame los productos de la categoría 'Papelería' que se han vendido, incluyendo cantidad y precio unitario"

@@ -1,0 +1,236 @@
+=================================================
+CONSULTAS PARA PROBAR QUE TODAS LAS TABLAS ESTÁN ENLAZADAS
+Base de Datos: bd_agentr
+=================================================
+
+RELAJONES ENTRE TABLAS:
+- Tramites ←→ Clientes (idCliente)
+- Tramites ←→ Empleados (idEmpleado)
+- Ventas ←→ Clientes (idCliente)
+- Ventas ←→ Empleados (idEmpleado)
+- DetalleVenta ←→ Ventas (idVenta)
+- DetalleVenta ←→ Productos (idProducto)
+- Pagos ←→ Ventas (idVenta)
+
+=================================================
+FASE 1: VERIFICAR TABLAS BÁSICAS (SIN RELACIONES)
+=================================================
+
+1. Muéstrame todos los empleados
+2. Lista todos los clientes
+3. Quiero ver todos los productos
+4. Muéstrame todas las tablas del sistema
+5. ¿Cuántos registros hay en cada tabla?
+
+
+=================================================
+FASE 2: PROBAR RELACION Tramites ←→ Clientes + Empleados
+=================================================
+
+6. Muéstrame todos los trámites con el nombre del cliente y empleado que los atendió
+
+7. Lista los trámites del cliente llamado Ana González con el nombre del empleado
+
+8. ¿Cuáles son los trámites de tipo SAT? Incluye nombre del cliente y empleado
+
+9. Muéstrame los trámites atendidos por el empleado José Ramírez con el nombre del cliente
+
+10. Lista los trámites ordenados por fecha con el nombre completo del cliente y empleado
+
+
+=================================================
+FASE 3: PROBAR RELACION Ventas ←→ Clientes + Empleados
+=================================================
+
+11. Muéstrame todas las ventas con el nombre del cliente y empleado que las realizó
+
+12. Lista las ventas del cliente Ana González con el nombre del empleado
+
+13. ¿Cuáles son las ventas realizadas por María López? Incluye el nombre del cliente
+
+14. Muéstrame las ventas con total mayor a 40, incluyendo nombre del cliente y empleado
+
+15. Lista todas las ventas ordenadas por fecha con los nombres completos de cliente y empleado
+
+
+=================================================
+FASE 4: PROBAR RELACION DetalleVenta ←→ Ventas + Productos
+=================================================
+
+16. Muéstrame los detalles de venta con el nombre del producto
+
+17. ¿Qué productos se vendieron en la venta número 1? Incluye cantidad y precio unitario
+
+18. Lista todos los productos vendidos con su cantidad y precio
+
+19. Muéstrame los detalles de venta con el nombre del producto ordenados por subtotal
+
+20. ¿Cuáles son los productos más vendidos? Incluye nombre, cantidad total y subtotal
+
+
+=================================================
+FASE 5: PROBAR RELACION Pagos ←→ Ventas
+=================================================
+
+21. Muéstrame todos los pagos con el total de la venta correspondiente
+
+22. Lista los pagos realizados con el método de pago y el total de la venta
+
+23. ¿Cuáles son los pagos de la venta número 1?
+
+24. Muéstrame todos los pagos ordenados por monto con el total de la venta
+
+
+=================================================
+FASE 6: CONSULTAS COMPLEJAS (MÚLTIPLES JOINs)
+=================================================
+
+25. Muéstrame las ventas con el nombre del cliente, empleado, productos vendidos y total
+
+26. Lista los detalles de venta con el nombre del cliente, empleado y producto
+
+27. Muéstrame los pagos con el nombre del cliente, empleado y monto total de la venta
+
+28. ¿Cuáles son todos los trámites con el nombre completo del cliente, empleado y tipo?
+
+29. Lista las ventas con el nombre del cliente y productos incluidos, ordenado por fecha
+
+
+=================================================
+FASE 7: INSERTAR DATOS PARA PROBAR FOREIGN KEYS
+=================================================
+
+30. Agrégame un trámite tipo MINEDUC para el cliente con ID 1 y empleado con ID 2, precio 15.00, fecha 10/10/2025
+
+31. Agrégame una venta para el cliente con ID 2 y empleado con ID 1, fecha 15/10/2025
+
+32. Agrégame un detalle de venta para la venta con ID 2, producto con ID 3, cantidad 4, precio 12.00
+
+33. Agrégame un pago para la venta con ID 2, monto 48.00, método Efectivo, fecha 15/10/2025
+
+
+=================================================
+FASE 8: AGREGAR DATOS COMPLETOS (PRUEBA INTEGRIDAD)
+=================================================
+
+34. Agrégame un empleado llamado Roberto Carlos Fernández Martínez, puesto Cajero, teléfono 5555-9999, salario 3600, contratado el 18/09/2023
+
+35. Agrégame a la cliente Elena María Solís Herrera, teléfono 5555-7777, correo elenasolis@gmail.com, dirección Zona 3
+
+36. Agrégame un producto llamado Marcador permanente, descripción Punta fina negro, precio 8.50, stock 35, categoría Papelería
+
+37. Agrégame un trámite tipo CGC para el cliente Elena María con descripción Licencia de conducir, precio 50.00, fecha 20/10/2025, atendido por Roberto Carlos
+
+38. Agrégame una venta para Elena María, realizada por Roberto Carlos, fecha 20/10/2025, total 0.00
+
+39. Agrégame a la venta anterior: 2 Marcadores permanentes a precio 8.50 cada uno
+
+40. Agrégame un pago para esa venta: monto 17.00, método Tarjeta, fecha 20/10/2025
+
+
+=================================================
+FASE 9: ACTUALIZAR Y ELIMINAR (PRUEBA CASCADA)
+=================================================
+
+41. Cambia el correo del cliente Elena María Solís Herrera a elena.solis@gmail.com
+
+42. Actualiza el salario del empleado Roberto Carlos Fernández a 3700
+
+43. Modifica el stock del producto Marcador permanente a 40
+
+44. Cambia el total de la venta con ID 2 a 50.00
+
+45. Elimina el trámite con ID 3
+
+46. Elimina la venta con ID 2
+
+
+=================================================
+FASE 10: CONSULTAS ESTADÍSTICAS CON RELACIONES
+=================================================
+
+47. ¿Cuántos trámites ha atendido cada empleado? Incluye el nombre del empleado
+
+48. ¿Cuántas ventas ha realizado cada empleado? Incluye el nombre completo
+
+49. ¿Cuántos productos ha comprado cada cliente? Incluye el nombre del cliente
+
+50. ¿Cuál es el total recaudado por cada empleado en trámites? Incluye el nombre
+
+51. ¿Cuál es el total de ventas por cada cliente? Incluye el nombre del cliente
+
+52. ¿Qué productos se han vendido más? Incluye nombre y cantidad total vendida
+
+53. ¿Cuál es el promedio de ventas por empleado? Incluye el nombre del empleado
+
+54. ¿Qué clientes tienen más trámites registrados? Incluye el nombre del cliente
+
+
+=================================================
+FASE 11: PRUEBAS DE CASOS ESPECIALES
+=================================================
+
+55. Muéstrame los clientes que NO tienen trámites registrados
+
+56. Lista los productos que NO se han vendido nunca
+
+57. ¿Qué empleados NO han realizado ventas?
+
+58. Muéstrame las ventas que NO tienen pagos registrados
+
+59. Lista los clientes que han hecho más de una compra, con el total de compras
+
+
+=================================================
+FASE 12: CONSULTAS COMBINADAS (TODAS LAS TABLAS)
+=================================================
+
+60. Dame un reporte completo: ventas con cliente, empleado, productos, detalles y pagos
+
+61. Muéstrame todo el historial del cliente Ana González: trámites, ventas y pagos
+
+62. ¿Cuál es el empleado más eficiente? (suma de ventas y trámites con totales)
+
+
+=================================================
+INSTRUCCIONES PARA PROBAR
+=================================================
+
+PASO 1: Ejecuta las consultas 1-5 para verificar que las tablas básicas existen
+
+PASO 2: Ejecuta las consultas 6-10 para probar la relación Tramites ←→ Clientes + Empleados
+
+PASO 3: Ejecuta las consultas 11-15 para probar la relación Ventas ←→ Clientes + Empleados
+
+PASO 4: Ejecuta las consultas 16-20 para probar la relación DetalleVenta ←→ Ventas + Productos
+
+PASO 5: Ejecuta las consultas 21-24 para probar la relación Pagos ←→ Ventas
+
+PASO 6: Ejecuta las consultas 25-29 para probar relaciones complejas con múltiples JOINs
+
+PASO 7: Ejecuta las consultas 30-33 para INSERTAR datos y probar las foreign keys
+
+PASO 8: Ejecuta las consultas 34-39 para crear un flujo completo de datos
+
+PASO 9: Ejecuta las consultas 41-46 para ACTUALIZAR y ELIMINAR (probar cascada)
+
+PASO 10: Ejecuta las consultas 47-54 para estadísticas con relaciones
+
+PASO 11: Ejecuta las consultas 55-59 para casos especiales (LEFT JOIN)
+
+PASO 12: Ejecuta las consultas 60-62 para reportes completos
+
+
+=================================================
+VERIFICACIÓN FINAL
+=================================================
+
+✅ Si TODAS las consultas de las FASES 1-5 funcionan: Las relaciones básicas están bien
+✅ Si las consultas 6-24 funcionan: Los JOINs están correctos
+✅ Si las consultas 30-39 funcionan: Las foreign keys permiten INSERT
+✅ Si las consultas 41-46 funcionan: Las actualizaciones y deletes en cascada funcionan
+✅ Si las consultas 47-62 funcionan: El sistema completo está operativo
+
+
+=================================================
+

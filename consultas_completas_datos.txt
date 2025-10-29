@@ -1,0 +1,271 @@
+=================================================
+CONSULTAS PARA AGREGAR MÁS DATOS Y PROBAR
+Base de Datos: bd_agentr
+=================================================
+
+PARTE 1: AGREGAR MÁS EMPLEADOS
+=================================================
+
+1. Agrégame el empleado Carlos Alberto Herrera Méndez, puesto Supervisor, teléfono 5555-1111, salario 4500, contratado el 01/03/2023
+
+2. Agrégame la empleada Laura Beatriz Torres García, puesto Cajera, teléfono 5555-2222, salario 3600, contratada el 15/06/2023
+
+3. Agrégame el empleado Fernando Antonio Rivera Martínez, puesto Encargado de Inventario, teléfono 5555-3333, salario 3800, contratado el 10/09/2022
+
+4. Agrégame la empleada Patricia Elena Santos Pérez, puesto Coordinadora de Trámites, teléfono 5555-4444, salario 4200, contratada el 20/11/2023
+
+5. Agrégame el empleado Miguel Ángel Córdoba Sánchez, puesto Gerente, teléfono 5555-5555, salario 5500, contratado el 05/01/2022
+
+
+PARTE 2: AGREGAR MÁS CLIENTES
+=================================================
+
+6. Agrégame al cliente Julio César Mendoza López, teléfono 5555-6666, correo juliocesarmendoza@gmail.com, dirección Barrio Centro, Cobán
+
+7. Agrégame a la cliente María Isabel Vega Díaz, teléfono 5555-7777, correo marisavegadiaz@hotmail.com, dirección Zona 10
+
+8. Agrégame al cliente Pedro Luis Morales Sánchez, teléfono 5555-8888, correo pedroluismorales@gmail.com, dirección Barrio San Francisco
+
+9. Agrégame a la cliente Carmen Rosa Fuentes Gutiérrez, teléfono 5555-9999, correo carmenrosa@gmail.com, dirección Colonia Santa Elena
+
+10. Agrégame al cliente Manuel Alejandro Barrios Morales, teléfono 5555-0000, correo manuelbarrios@gmail.com, dirección Barrio El Calvario
+
+11. Agrégame a la cliente Julia Alejandra Hernández Villatoro, teléfono 5555-1212, correo juliaalexandra@gmail.com, dirección Zona 12
+
+12. Agrégame al cliente Edgar Alberto Villatoro Ríos, teléfono 5555-2323, correo edgarrios@yahoo.com, dirección Barrio El Amparo
+
+
+PARTE 3: AGREGAR MÁS PRODUCTOS
+=================================================
+
+13. Agrégame el producto Regla de 30 cm, descripción Transparente con marcas en centímetros y pulgadas, precio 5.50, stock 80, categoría Papelería
+
+14. Agrégame el producto Marcador permanente azul, descripción Punta fina indeleble azul, precio 9.00, stock 60, categoría Papelería
+
+15. Agrégame el producto Libro de Español, descripción Nivel intermedio, gramática y lectura, precio 58.00, stock 10, categoría Librería
+
+16. Agrégame el producto Correcto líquido, descripción Líquido corrector blanco, precio 15.00, stock 40, categoría Papelería
+
+17. Agrégame el producto Calculadora científica, descripción Funciones avanzadas con pantalla LCD, precio 120.00, stock 12, categoría Oficina
+
+18. Agrégame el producto Carpeta de 3 anillos, descripción Azul tamaño carta, precio 25.00, stock 35, categoría Oficina
+
+19. Agrégame el producto Resaltador amarillo, descripción Marcador fluorescente punta gruesa, precio 7.50, stock 90, categoría Papelería
+
+20. Agrégame el producto Clip metálico, descripción Pinzas de metal tamaño mediano 100 unidades, precio 12.00, stock 150, categoría Oficina
+
+
+PARTE 4: AGREGAR VENTAS COMPLETAS (CON DETALLES Y PAGOS)
+=================================================
+
+21. Agrégame una venta para el cliente Julio César, realizada por Laura Beatriz, fecha 01/11/2025, total 0.00
+
+22. Agrégame a esa venta: 3 Reglas a precio 5.50 cada una y 2 Marcadores permanentes azul a precio 9.00 cada uno
+
+23. Agrégame el pago de esa venta: monto 34.50, método Efectivo, fecha 01/11/2025
+
+24. Agrégame una venta para la cliente María Isabel, realizada por Carlos Alberto, fecha 02/11/2025, total 0.00
+
+25. Agrégame a esa venta: 1 Libro de Español a precio 58.00 y 5 Resaltadores amarillos a precio 7.50 cada uno
+
+26. Agrégame el pago de esa venta: monto 95.50, método Tarjeta, fecha 02/11/2025
+
+27. Agrégame una venta para el cliente Pedro Luis, realizada por Fernando Antonio, fecha 03/11/2025, total 0.00
+
+28. Agrégame a esa venta: 2 Correcto líquido a precio 15.00 cada uno y 10 Clips metálicos a precio 12.00
+
+29. Agrégame el pago de esa venta: monto 150.00, método Transferencia, fecha 03/11/2025
+
+30. Agrégame una venta para la cliente Carmen Rosa, realizada por Laura Beatriz, fecha 04/11/2025, total 0.00
+
+31. Agrégame a esa venta: 1 Calculadora científica a precio 120.00 y 4 Resaltadores amarillos a precio 7.50 cada uno
+
+32. Agrégame el pago de esa venta: monto 150.00, método Efectivo, fecha 04/11/2025
+
+
+PARTE 5: AGREGAR MÁS TRÁMITES
+=================================================
+
+33. Agrégame un trámite tipo SAT para el cliente Julio César, descripción Declaración tributaria, precio 75.00, fecha 01/11/2025, atendido por Patricia Elena
+
+34. Agrégame un trámite tipo RENAP para la cliente María Isabel, descripción Solicitud de DPI, precio 30.00, fecha 02/11/2025, atendido por Patricia Elena
+
+35. Agrégame un trámite tipo MINEDUC para el cliente Pedro Luis, descripción Legalización de título, precio 20.00, fecha 03/11/2025, atendido por José Ramírez
+
+36. Agrégame un trámite tipo CGC para la cliente Carmen Rosa, descripción Expedición de certificado, precio 45.00, fecha 04/11/2025, atendido por Patricia Elena
+
+37. Agrégame un trámite tipo SAT para el cliente Manuel Alejandro, descripción Consulta tributaria, precio 50.00, fecha 05/11/2025, atendido por José Ramírez
+
+38. Agrégame un trámite tipo RENAP para la cliente Julia Alejandra, descripción Copia certificada de acta, precio 35.00, fecha 05/11/2025, atendido por Patricia Elena
+
+
+PARTE 6: CONSULTAS PARA PROBAR CON LOS NUEVOS DATOS
+=================================================
+
+39. Muéstrame todos los empleados ordenados por salario de mayor a menor
+
+40. Lista todos los productos de la categoría Papelería ordenados por stock
+
+41. ¿Cuántas ventas ha realizado cada empleado? Incluye el nombre completo
+
+42. Muéstrame las ventas del cliente Julio César con el nombre del empleado y productos
+
+43. ¿Cuáles son los trámites atendidos por Patricia Elena? Incluye nombre del cliente y tipo
+
+44. Lista todas las ventas realizadas por Laura Beatriz con el nombre del cliente
+
+45. ¿Qué productos se han vendido más veces? Incluye nombre y cantidad total
+
+46. Muéstrame los clientes que han realizado más de una venta
+
+47. ¿Cuál es el total de ventas por cada empleado? Incluye el nombre del empleado
+
+48. Lista todos los trámites de tipo SAT con el nombre del cliente y empleado
+
+49. ¿Cuáles son las ventas con total mayor a 100? Incluye cliente, empleado y productos
+
+50. Muéstrame los productos con stock menor a 50
+
+51. ¿Qué clientes tienen más trámites registrados? Incluye el nombre del cliente
+
+52. Lista los pagos realizados con método Tarjeta, incluyendo cliente y venta
+
+53. ¿Cuál es el promedio de salario por puesto?
+
+54. Muéstrame todos los trámites de tipo RENAP con el nombre completo del cliente y empleado
+
+
+PARTE 7: CONSULTAS CON JOINs COMPLEJOS
+=================================================
+
+55. Muéstrame las ventas con el nombre completo del cliente, empleado, productos vendidos y total
+
+56. Lista todos los trámites con el nombre del cliente y empleado que los atendió, ordenados por fecha
+
+57. ¿Cuáles son las ventas realizadas por Laura Beatriz? Incluye nombre del cliente, productos y total
+
+58. Muéstrame los detalles de las ventas con el nombre del producto, cliente y empleado
+
+59. Lista todos los pagos con el nombre del cliente, empleado, método de pago y monto
+
+60. ¿Qué productos ha comprado el cliente Julio César? Incluye nombre del producto y cantidad
+
+61. Muéstrame el historial completo del cliente María Isabel: trámites y ventas con empleados
+
+62. Lista las ventas con productos de la categoría Oficina, incluyendo cliente y empleado
+
+63. ¿Cuánto ha vendido cada empleado en total? Incluye nombre completo y suma de ventas
+
+64. Muéstrame los trámites realizados en noviembre 2025 con el nombre del cliente y empleado
+
+
+PARTE 8: CONSULTAS ESTADÍSTICAS
+=================================================
+
+65. ¿Cuántos empleados tenemos en total?
+
+66. ¿Cuántos clientes han realizado compras?
+
+67. ¿Cuál es el producto más caro?
+
+68. ¿Cuál es el promedio de salarios de los empleados?
+
+69. ¿Cuánto se ha vendido en total?
+
+70. ¿Cuántos trámites de cada tipo se han realizado?
+
+71. ¿Qué producto tiene más stock?
+
+72. ¿Cuál es el empleado mejor pagado?
+
+73. ¿Qué categoría de productos se vende más?
+
+74. ¿Cuánto se ha recaudado por todos los pagos?
+
+75. ¿Cuántas ventas se han realizado por cada método de pago?
+
+76. ¿Cuál es la fecha de venta más reciente?
+
+
+PARTE 9: CONSULTAS DE ACTUALIZACIÓN
+=================================================
+
+77. Cambia el salario de Carlos Alberto a 4700
+
+78. Actualiza el teléfono de Julio César Mendoza López a 5555-1111
+
+79. Modifica el stock del producto Regla de 30 cm a 90
+
+80. Cambia el precio del trámite con ID 1 a 80.00
+
+81. Actualiza la dirección de María Isabel Vega Díaz a Zona 11
+
+82. Modifica el puesto de Laura Beatriz Torres García a Supervisora
+
+83. Cambia la categoría del producto Marcador permanente azul a Oficina
+
+84. Actualiza el correo de Pedro Luis Morales Sánchez a pedro.morales@gmail.com
+
+
+PARTE 10: CONSULTAS DE ELIMINACIÓN (PROBAR CASCADA)
+=================================================
+
+85. Elimina el cliente Edgar Alberto Villatoro Ríos
+
+86. Borra el empleado con ID 3
+
+87. Elimina el producto Regla de 30 cm
+
+88. Borra el trámite con ID 10
+
+89. Elimina la venta con ID 4
+
+
+PARTE 11: CONSULTAS FILTRADAS AVANZADAS
+=================================================
+
+90. Muéstrame los productos cuyo precio está entre 5 y 20
+
+91. Lista los clientes cuyo nombre empieza con María
+
+92. ¿Cuáles son las ventas realizadas en noviembre 2025?
+
+93. Muéstrame los empleados contratados después de marzo 2023
+
+94. Lista los productos de la categoría Papelería con stock mayor a 50
+
+95. ¿Cuáles son los trámites con precio mayor a 40?
+
+96. Muéstrame las ventas con total mayor a 100 realizadas por Laura Beatriz
+
+97. Lista los productos cuyo nombre contiene Libro
+
+98. ¿Cuáles son los clientes sin correo electrónico?
+
+
+PARTE 12: CONSULTAS COMBINADAS FINALES
+=================================================
+
+99. Dame un reporte de todas las ventas con cliente, empleado, productos, detalles y pagos
+
+100. Muéstrame el top 5 de productos más vendidos con su cantidad total
+
+=================================================
+INSTRUCCIONES DE USO
+=================================================
+
+1. EJECUTA en orden las consultas 1-38 para agregar datos completos
+2. LUEGO prueba las consultas 39-76 para verificar que todo funciona
+3. USA las consultas 77-84 para hacer actualizaciones
+4. PRUEBA las consultas 85-89 para verificar la eliminación en cascada
+5. EJECUTA las consultas 90-100 para consultas avanzadas
+
+El objetivo es tener:
+- 7 empleados (2 originales + 5 nuevos)
+- 8 clientes (2 originales + 6 nuevos)
+- 12 productos (4 originales + 8 nuevos)
+- 5 ventas con sus detalles y pagos
+- 8 trámites de diferentes tipos
+
+Esto te dará una base de datos completa para probar todas las funcionalidades del agente IA.
+

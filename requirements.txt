@@ -1,0 +1,4 @@
+flet
+groq
+mysql-connector-python
+python-dotenv

@@ -1,0 +1,272 @@
+=================================================
+CONSULTAS PARA PROBAR EL AGENTE IA
+Base de Datos: bd_agentr
+=================================================
+
+CATEGORÍA 1: CONSULTAS SELECT SIMPLES
+=================================================
+
+1. Muéstrame todos los empleados
+
+2. Lista todos los clientes con sus datos completos
+
+3. Quiero ver todos los productos disponibles
+
+4. Muéstrame todos los trámites registrados
+
+5. Lista todas las ventas realizadas
+
+6. Muéstrame todos los detalles de venta
+
+7. Quiero ver todos los pagos registrados
+
+8. Muéstrame solo los productos de la categoría 'Papelería'
+
+9. Lista solo los trámites de tipo 'SAT'
+
+10. Muéstrame todos los productos con stock mayor a 20
+
+
+CATEGORÍA 2: CONSULTAS SELECT CON FILTROS (WHERE)
+=================================================
+
+11. Muéstrame los empleados que ganan más de 3000
+
+12. Lista los clientes cuyo nombre empieza con 'Ana'
+
+13. Quiero ver los productos cuyo precio está entre 10 y 50
+
+14. Muéstrame los trámites realizados en el año 2025
+
+15. Lista las ventas del cliente con ID 1
+
+16. Muéstrame los productos de categoría 'Librería' con precio menor a 60
+
+17. Quiero ver los trámites de tipo 'RENAP' cuyo precio sea mayor a 20
+
+18. Lista los empleados contratados antes del 2023
+
+19. Muéstrame los clientes que tienen correo electrónico
+
+20. Quiero ver los productos con stock igual a 0
+
+
+CATEGORÍA 3: CONSULTAS INSERT (AGREGAR DATOS)
+=================================================
+
+21. Agrégame un empleado llamado Luis Enrique Cab Caal con puesto de Cajero, teléfono 55551234, salario 3500, contratado el 15/03/2024
+
+22. Agrégame a la cliente María Elena Pérez Herrera con teléfono 55554321, correo mariaperez@gmail.com y dirección en Zona 5
+
+23. Agrégame un producto llamado Goma de borrar con descripción Punta y goma, precio 3.50, stock 45, categoría Papelería
+
+24. Agrégame un trámite tipo MINEDUC, descripción Constancia de estudios, precio 15.00, fecha de registro 05/10/2025, para el cliente con ID 1 y empleado con ID 2
+
+25. Agrégame un nuevo empleado llamado Roberto Carlos Morales Salazar con puesto Encargado de Ventas, teléfono 55556789, salario 4200, contratado el 20/08/2023
+
+26. Agrégame a la cliente Rosa María González López con teléfono 55559876, correo rosagonzalez@yahoo.com y dirección en Barrio El Centro
+
+27. Agréga el producto Libro de inglés con descripción Nivel intermedio, precio 65.00, stock 8, categoría Librería
+
+28. Agrégame un trámite tipo CGC, descripción Renovación de licencia, precio 30.00, fecha 10/10/2025, para el cliente con ID 2 y empleado con ID 1
+
+29. Agrégame una venta para el cliente con ID 1, empleado con ID 1, fecha 12/10/2025, total 0.00
+
+30. Agrégame un detalle de venta para la venta con ID 2, producto con ID 3, cantidad 5, precio unitario 12.00
+
+
+CATEGORÍA 4: CONSULTAS UPDATE (MODIFICAR DATOS)
+=================================================
+
+31. Cambia el salario del empleado José Ramírez a 4500
+
+32. Actualiza el teléfono del cliente Carlos Méndez a 55551111
+
+33. Modifica el stock del producto Lapicero azul a 250
+
+34. Cambia el precio del trámite con ID 1 a 12.00
+
+35. Actualiza la dirección de Ana González a Zona 2, Cobán
+
+36. Modifica el puesto de María López a Supervisor
+
+37. Cambia la categoría del producto Cuaderno universitario a 'Oficina'
+
+38. Actualiza el total de la venta con ID 1 a 50.00
+
+39. Modifica la descripción del producto con ID 4 a Libro de Matemáticas Avanzado
+
+40. Cambia la fecha de contratación de José Ramírez a 2023-06-15
+
+
+CATEGORÍA 5: CONSULTAS DELETE (ELIMINAR DATOS)
+=================================================
+
+41. Elimina el cliente con ID 3
+
+42. Borra el empleado Luis Enrique Cab Caal
+
+43. Elimina el producto Goma de borrar
+
+44. Borra el trámite con ID 3
+
+45. Elimina la venta con ID 3
+
+46. Borra el cliente Roberto Carlos Morales Salazar
+
+47. Elimina el producto Libro de inglés
+
+48. Borra el trámite de tipo CGC del cliente con ID 2
+
+
+CATEGORÍA 6: CONSULTAS CON INNER JOIN (RELACIONES)
+=================================================
+
+49. Muéstrame todas las ventas con el nombre completo del cliente y empleado que las realizó
+
+50. Lista todos los trámites realizados con el nombre del cliente y empleado que los atendió
+
+51. ¿Cuáles son los productos que se han vendido? Incluye el nombre del producto y cantidad
+
+52. Muéstrame los detalles de venta con el nombre del producto
+
+53. Lista todos los pagos realizados con el nombre del cliente de la venta correspondiente
+
+54. ¿Qué productos se vendieron en la venta número 1? Incluye nombre del producto y cantidad
+
+55. Muéstrame las ventas del cliente con nombre Ana con el nombre del empleado que las realizó
+
+56. Lista todos los trámites de tipo SAT con el nombre del cliente y empleado
+
+57. ¿Cuáles son los productos de la categoría Papelería que se han vendido? Incluye cantidad y precio unitario
+
+58. Muéstrame todas las ventas realizadas por el empleado con nombre María con el nombre del cliente
+
+59. Lista todos los pagos realizados con el nombre del empleado y cliente de la venta correspondiente
+
+60. ¿Qué productos se han vendido más? Ordena por cantidad descendente
+
+61. Muéstrame los trámites realizados por el empleado José Ramírez con el nombre del cliente
+
+62. Lista las ventas con el total mayor a 40, incluyendo nombre del cliente y empleado
+
+
+CATEGORÍA 7: CONSULTAS CON FUNCIONES AGREGADAS
+=================================================
+
+63. ¿Cuántos empleados tenemos?
+
+64. ¿Cuál es el total de ventas realizadas?
+
+65. ¿Cuántos productos hay en cada categoría?
+
+66. ¿Cuál es el salario promedio de los empleados?
+
+67. ¿Cuánto se ha recaudado en total por pagos?
+
+68. ¿Cuántos trámites se han realizado de cada tipo?
+
+69. ¿Cuál es el producto más caro?
+
+70. ¿Cuál es el salario máximo de los empleados?
+
+71. ¿Cuántos clientes tienen correo electrónico?
+
+72. ¿Cuál es el total de stock de productos de la categoría Papelería?
+
+73. ¿Cuántos trámites ha atendido cada empleado?
+
+74. ¿Cuál es el precio promedio de los productos?
+
+
+CATEGORÍA 8: CONSULTAS COMPLEJAS (ORDER BY, GROUP BY, HAVING)
+=================================================
+
+75. Lista los empleados ordenados por salario de forma descendente
+
+76. Muéstrame los productos ordenados por precio ascendente
+
+77. Lista los clientes ordenados alfabéticamente por apellido
+
+78. ¿Cuáles son los trámites ordenados por precio de mayor a menor?
+
+79. Muéstrame las ventas ordenadas por fecha más reciente
+
+80. Lista los productos con más stock, ordenados de mayor a menor
+
+81. ¿Cuántas ventas ha realizado cada empleado? Ordena por cantidad de ventas
+
+82. ¿Cuál es el total de ventas por cliente? Ordena por total descendente
+
+83. Muéstrame los productos cuya categoría tiene más de 3 productos
+
+84. Lista los empleados que han procesado más de 2 trámites
+
+
+CATEGORÍA 9: CONSULTAS CON FILTROS AVANZADOS
+=================================================
+
+85. Muéstrame los clientes que tienen un teléfono que termina en '65'
+
+86. Lista los productos cuyo nombre contiene 'Libro'
+
+87. Quiero ver los trámites realizados entre el 01/10/2025 y el 10/10/2025
+
+88. Muéstrame las ventas realizadas por María López o José Ramírez
+
+89. Lista los productos cuyo precio está entre 5 y 20 y son de categoría Papelería
+
+90. Muéstrame los clientes que tienen dirección pero no tienen correo
+
+91. Quiero ver los trámites que tienen un precio superior a la media
+
+92. Lista los empleados contratados en los últimos 2 años
+
+
+CATEGORÍA 10: CONSULTAS COMERCIALES/ESTADÍSTICAS
+=================================================
+
+93. ¿Cuántas ventas se han realizado en total?
+
+94. ¿Cuál ha sido la venta con mayor total?
+
+95. ¿Qué productos se han vendido más veces?
+
+96. ¿Cuánto se ha ganado en total por todos los trámites?
+
+97. ¿Cuál es el promedio de venta por transacción?
+
+98. ¿Cuántos clientes diferentes han comprado?
+
+99. ¿Cuál es el producto más vendido en cantidad?
+
+100. ¿Cuánto stock total hay en el inventario?
+
+
+=================================================
+CONSULTAS ESPECIALES PARA PROBAR CASOS LÍMITE
+=================================================
+
+101. Agrégame un cliente con nombre de una sola palabra: Ricardo con apellido Maldonado López, teléfono 55554444
+
+102. Agrégame un empleado con 3 palabras en el nombre: Juan Pedro Martínez Sánchez, puesto Gerente, salario 5000
+
+103. Modifica al cliente Carlos Méndez para que su correo sea carlosmendez@gmail.com
+
+104. Muéstrame todos los trámites que no tienen cliente asignado
+
+105. Lista los productos que no se han vendido nunca
+
+=================================================
+NOTAS PARA PROBAR
+=================================================
+
+- Las consultas 21-30 prueban el sistema de división de nombres en palabras múltiples
+- Las consultas 49-62 prueban INNER JOINs entre diferentes tablas
+- Las consultas 63-74 prueban funciones agregadas (COUNT, SUM, AVG, MAX, MIN)
+- Las consultas 75-84 prueban ORDER BY y GROUP BY
+- Las consultas 85-92 prueban filtros avanzados con LIKE, BETWEEN, IN
+- Las consultas 101-105 prueban casos límite y escenarios especiales
+
+Empieza con las consultas más simples (1-10) y luego avanza a las más complejas según veas que el agente funciona correctamente.
+

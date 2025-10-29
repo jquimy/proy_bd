@@ -1,0 +1,321 @@
+=================================================
+CONSULTAS PARA PROBAR EL AGENTE IA
+Base de datos: bd_agentr_completo
+=================================================
+
+CONSULTAS CON DATOS REALES DE TU BASE DE DATOS
+=================================================
+
+CATEGORÍA 1: CONSULTAS SELECT SIMPLES
+=================================================
+
+1. Muéstrame todos los empleados
+
+2. Lista todos los clientes
+
+3. Quiero ver todos los productos
+
+4. Muéstrame todos los trámites
+
+5. Lista todas las ventas
+
+6. Quiero ver todos los pagos
+
+7. Muéstrame solo los productos de la categoría 'Papelería'
+
+8. Lista los productos de la categoría 'Oficina'
+
+9. Muéstrame solo los trámites de tipo 'SAT'
+
+10. Lista los trámites de tipo 'RENAP'
+
+
+CATEGORÍA 2: CONSULTAS CON NOMBRES ESPECÍFICOS
+=================================================
+
+11. Muéstrame los datos del empleado Patricia Elena Santos Pérez
+
+12. Lista los datos de la cliente Ana González
+
+13. Quiero ver el producto Calculadora científica
+
+14. Muéstrame los trámites atendidos por Patricia Elena Santos Pérez
+
+15. Lista las ventas realizadas por Carlos Alberto Herrera Méndez
+
+16. Quiero ver todos los trámites del cliente Julio César Mendoza López
+
+17. Muéstrame las ventas del cliente María Isabel Vega Díaz
+
+18. Lista los datos del empleado Miguel Ángel Córdoba Sánchez
+
+
+CATEGORÍA 3: CONSULTAS CON INNER JOIN
+=================================================
+
+19. Muéstrame todas las ventas con el nombre completo del cliente y empleado
+
+20. Lista todos los trámites con el nombre del cliente y empleado que los atendió
+
+21. ¿Qué productos ha comprado Ana González? Incluye nombre del producto y cantidad
+
+22. Muéstrame los detalles de las ventas de Julio César Mendoza López con el nombre del producto
+
+23. ¿Cuáles son los trámites atendidos por José Ramírez? Incluye nombre del cliente y tipo de trámite
+
+24. Lista todas las ventas realizadas por Carlos Alberto Herrera Méndez con el nombre del cliente
+
+25. Muéstrame los pagos realizados con el nombre del cliente y método de pago
+
+26. ¿Qué productos se han vendido? Incluye nombre del producto, cantidad y precio unitario
+
+27. Lista los trámites de tipo SAT con el nombre del cliente y empleado
+
+28. Muéstrame el historial de ventas de Pedro Luis Morales Sánchez con productos incluidos
+
+
+CATEGORÍA 4: CONSULTAS INSERT (AGREGAR DATOS)
+=================================================
+
+29. Agrégame un empleado llamado Roberto Carlos Méndez López con puesto Supervisor, teléfono 5555-4567, salario 4400, contratado el 15/08/2023
+
+30. Agrégame a la cliente Diana Carolina Vásquez Morales con teléfono 5555-7890, correo dianavasquez@gmail.com y dirección en Zona 5, Cobán
+
+31. Agrégame un producto llamado Compás escolar con descripción Metal con punta de grafito y regla integrada, precio 8.00, stock 45, categoría Papelería
+
+32. Agrégame un trámite tipo SAT para el cliente Julio César Mendoza López, descripción Consulta de RUC, precio 40.00, fecha 20/11/2025, atendido por Patricia Elena Santos Pérez
+
+33. Agrégame una venta para la cliente Ana González, realizada por Carlos Alberto Herrera Méndez, fecha 25/11/2025, total 0.00
+
+34. Agrégame a esa venta: 5 Resaltadores amarillos a precio 7.50 cada uno y 3 Tijeras escolares a precio 12.00 cada una
+
+35. Agrégame el pago de esa venta: monto 79.50, método Tarjeta, fecha 25/11/2025
+
+
+CATEGORÍA 5: CONSULTAS UPDATE (MODIFICAR DATOS)
+=================================================
+
+36. Cambia el salario de Patricia Elena Santos Pérez a 4500
+
+37. Actualiza el teléfono de Julio César Mendoza López a 5555-9999
+
+38. Modifica el stock del producto Resaltador amarillo a 100
+
+39. Cambia el precio del trámite con ID 3 a 80.00
+
+40. Actualiza la dirección de Ana González a Zona 2, Cobán
+
+41. Modifica el puesto de María López a Cajera Superior
+
+42. Cambia el precio del producto Calculadora científica a 110.00
+
+43. Actualiza el correo de María Isabel Vega Díaz a mariaisabel@gmail.com
+
+
+CATEGORÍA 6: CONSULTAS CON FUNCIONES AGREGADAS
+=================================================
+
+44. ¿Cuántos empleados tenemos?
+
+45. ¿Cuántos clientes tenemos en total?
+
+46. ¿Cuál es el total de todas las ventas?
+
+47. ¿Cuántos trámites se han realizado?
+
+48. ¿Cuál es el salario promedio de los empleados?
+
+49. ¿Cuánto se ha recaudado en total por todos los pagos?
+
+50. ¿Cuántos trámites ha atendido cada empleado? Incluye el nombre del empleado
+
+51. ¿Cuál es el producto más caro?
+
+52. ¿Cuál es el salario máximo de los empleados?
+
+53. ¿Qué productos se han vendido más veces?
+
+54. ¿Cuál es el total de ventas por cada empleado? Incluye nombre del empleado
+
+
+CATEGORÍA 7: CONSULTAS CON ORDER BY
+=================================================
+
+55. Lista los empleados ordenados por salario de mayor a menor
+
+56. Muéstrame los productos ordenados por precio ascendente
+
+57. Lista los clientes ordenados alfabéticamente por apellido
+
+58. ¿Cuáles son las ventas ordenadas por fecha más reciente?
+
+59. Muéstrame los productos con más stock, ordenados de mayor a menor
+
+60. Lista los trámites ordenados por precio de mayor a menor
+
+61. ¿Cuáles son las ventas más grandes? Ordena por total descendente
+
+
+CATEGORÍA 8: CONSULTAS CON FILTROS AVANZADOS
+=================================================
+
+62. Muéstrame los empleados que ganan más de 4000
+
+63. Lista los productos cuyo precio está entre 10 y 50
+
+64. ¿Cuáles son los trámites realizados en noviembre de 2025?
+
+65. Muéstrame los productos de categoría Papelería con precio menor a 20
+
+66. Lista los clientes cuyo nombre contiene 'María'
+
+67. Quiero ver los trámites con precio mayor a 30
+
+68. Muéstrame las ventas realizadas en noviembre de 2025
+
+69. ¿Cuáles son los productos con stock mayor a 50?
+
+
+CATEGORÍA 9: CONSULTAS COMPLEJAS CON JOINs MÚLTIPLES
+=================================================
+
+70. Muéstrame el historial completo de ventas: cliente, empleado, productos, cantidades y total
+
+71. Lista todos los trámites con el nombre del cliente, tipo, precio y nombre del empleado que los atendió
+
+72. ¿Qué productos ha comprado cada cliente? Incluye nombre del cliente y productos
+
+73. Muéstrame todos los pagos con el nombre del cliente, empleado, monto y método de pago
+
+74. Lista las ventas de noviembre 2025 con todos los detalles: cliente, empleado, productos y total
+
+75. ¿Cuáles son los trámites atendidos por empleados con salario mayor a 4000? Incluye nombre del cliente y empleado
+
+
+CATEGORÍA 10: CONSULTAS ESTADÍSTICAS
+=================================================
+
+76. ¿Cuántas ventas se han realizado en total?
+
+77. ¿Cuál es la venta más grande realizada?
+
+78. ¿Qué producto tiene más stock?
+
+79. ¿Cuánto se ha ganado por todos los trámites?
+
+80. ¿Cuál es el promedio de venta por transacción?
+
+81. ¿Qué categoría de productos se vende más?
+
+82. ¿Cuántos trámites de cada tipo se han realizado?
+
+83. ¿Cuál es el total de ventas por categoría de productos?
+
+84. ¿Qué empleado ha atendido más trámites? Incluye nombre y cantidad
+
+
+CATEGORÍA 11: CONSULTAS ESPECIALES
+=================================================
+
+85. Muéstrame los clientes que han realizado más de una compra
+
+86. Lista los productos que no se han vendido nunca
+
+87. ¿Qué empleados no han realizado ventas?
+
+88. Muéstrame las ventas con el total calculado (suma de subtotales)
+
+89. Lista los clientes con más trámites registrados
+
+90. ¿Cuáles son los 3 productos más vendidos? Ordena por cantidad descendente
+
+91. Muéstrame el historial de trámites de Ana González
+
+92. Lista todos los trámites realizados por empleados con puesto 'Coordinadora de Trámites'
+
+
+CATEGORÍA 12: CONSULTAS DE NEGOCIO
+=================================================
+
+93. ¿Cuánto se ha facturado en total por todas las ventas?
+
+94. ¿Cuál es el empleado mejor pagado?
+
+95. Lista todos los clientes con su total de compras
+
+96. ¿Qué tipo de trámite genera más ingresos?
+
+97. Muéstrame el reporte de ventas por empleado con totales
+
+98. ¿Cuánto se recaudó en octubre de 2025?
+
+99. Lista los productos por categoría con su stock total
+
+100. Muéstrame un resumen completo: total de ventas, trámites y recaudación por pagos
+
+
+=================================================
+CONSULTAS PARA PROBAR NOMBRES MÚLTIPLES
+=================================================
+
+101. Agrégame a la cliente María Eugenia Fernández Rodríguez con teléfono 5555-3344, correo mariaeugenia@gmail.com, dirección Zona 3
+
+102. Agrégame el empleado Juan Carlos Martínez Hernández con puesto Cajero, teléfono 5555-6677, salario 3400, contratado el 10/12/2023
+
+103. Modifica al cliente Julio César Mendoza López para que su correo sea julio.mendoza@gmail.com
+
+104. Cambia el nombre del empleado Laura Beatriz Torres García a Laura Beatriz Torres Hernández
+
+
+=================================================
+INSTRUCCIONES DE USO
+=================================================
+
+1. Ejecuta la aplicación: python main.py
+2. Copia y pega las consultas una por una
+3. Empieza con las consultas 1-10 para verificar datos básicos
+4. Luego prueba las consultas 19-28 con JOINs
+5. Usa las consultas 29-35 para agregar datos
+6. Prueba las consultas 44-54 para estadísticas
+7. Las consultas 70-100 son para casos complejos
+
+Cada consulta está diseñada para funcionar con los datos exactos de tu base de datos.
+
+
+=================================================
+DATOS IMPORTANTES PARA REFERENCIA
+=================================================
+
+CLIENTES:
+- Ana González
+- Carlos Méndez  
+- Julio César Mendoza López
+- María Isabel Vega Díaz
+- Pedro Luis Morales Sánchez
+- Carmen Rosa Fuentes Gutiérrez
+- Manuel Alejandro Barrios Morales
+- Julia Alejandra Hernández Villatoro
+
+EMPLEADOS:
+- María López
+- José Ramírez
+- Carlos Alberto Herrera Méndez
+- Laura Beatriz Torres García
+- Fernando Antonio Rivera Martínez
+- Patricia Elena Santos Pérez
+- Miguel Ángel Córdoba Sánchez
+
+PRODUCTOS:
+- Cuaderno universitario
+- Lapicero azul
+- Tijeras escolares
+- Libro de Matemáticas
+- Regla de 30 cm
+- Marcador permanente azul
+- Libro de Español
+- Correcto líquido
+- Calculadora científica
+- Carpeta de 3 anillos
+- Resaltador amarillo
+- Clip metálico
+
